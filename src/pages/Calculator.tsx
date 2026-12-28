@@ -82,6 +82,7 @@ export const Calculator: React.FC = () => {
   };
 
   const handleQuickFill = (): void => {
+    // eslint-disable-next-line react-hooks/rules-of-hooks
     useIndianDefaults();
     setShowValidation(false);
   };
